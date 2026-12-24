@@ -11,10 +11,11 @@ const app = express();
 dotenv.config();
 app.use(express.json());
 app.use(cookieParser());
+console.log(process.env.frontend_url);
 
 app.use(cors({
-  origin:"https://laxmikyc-sunrise-update.netlify.app",
-  // origin:"http://localhost:5173",
+  // origin:"https://laxmikyc-sunrise-update.netlify.app",
+  origin:process.env.frontend_url,
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
   allowedHeaders: ["Content-Type", "Authorization"],
   credentials: true

@@ -3,10 +3,10 @@ import dotenv from "dotenv";
 import mongoose from "mongoose";
 import bcrypt from "bcryptjs";
 import validator from "validator";
-
 import Admin from "../models/admin.js";
 
 dotenv.config();
+console.log(process.env.ADMIN_EMAIL)
 
 const createAdmin = async () => {
   try {
